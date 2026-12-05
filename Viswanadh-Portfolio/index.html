@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Menuga Sai Venkata Viswanadh - Artificial Intelligence and Machine Learning Student Portfolio | Python, Machine Learning, Generative AI">
+<meta name="author" content="Menuga Sai Venkata Viswanadh">
+<title>Menuga Sai Venkata Viswanadh | AI & ML Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="particles"></canvas>
+
+<nav>
+  <div class="nav-inner">
+    <a class="brand" href="#home">MSVV</a>
+    <div class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#demo">AI Demo</a>
+      <a href="#certifications">Certs</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><i class="fas fa-moon"></i></button>
+      <a class="btn btn-primary" href="assets/resume/resume.pdf" target="_blank"><i class="fas fa-download"></i> Resume</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge"><span class="pulse"></span> Open to Internships</div>
+      <h1>Hi, I'm <span class="gradient-text" id="hero-name">Menuga Sai Venkata Viswanadh</span></h1>
+      <div class="role" id="hero-role">Artificial Intelligence and Machine Learning Student</div>
+      <p class="desc" id="hero-summary"></p>
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="#projects"><i class="fas fa-rocket"></i> View Projects</a>
+        <a class="btn" href="#demo"><i class="fas fa-brain"></i> Try AI Demo</a>
+      </div>
+      <div class="hero-social" id="hero-social"></div>
+    </div>
+    <div class="hero-visual">
+      <div class="orb o1"></div>
+      <div class="orb o2"></div>
+      <div class="orb o3"></div>
+      <div class="avatar-card">
+        <div class="avatar-ring"><div class="avatar-inner" id="avatar-initials">MV</div></div>
+        <div style="font-weight:700;font-size:18px" id="card-name"></div>
+        <div style="color:var(--muted);font-size:13px" id="card-role"></div>
+        <div class="chip-row" id="chip-row"></div>
+        <div class="stat-mini">
+          <div><b id="s-cgpa">8.73</b><span>CGPA</span></div>
+          <div><b id="s-proj">3</b><span>Projects</span></div>
+          <div><b id="s-cert">26</b><span>Certs</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      <p class="section-sub">Passionate about building intelligent solutions with data and code</p>
+      <div class="divider"></div>
+    </div>
+    <div class="about-grid">
+      <div class="card about-card reveal">
+        <div class="profile-ring"><div class="profile-inner" id="profile-initials">MV</div></div>
+        <h3 id="profile-name"></h3>
+        <p style="color:var(--muted);font-size:14px" id="profile-role"></p>
+        <ul class="info-list" id="info-list"></ul>
+      </div>
+      <div>
+        <div class="card reveal" style="margin-bottom:18px">
+          <h4 style="margin-bottom:8px"><i class="fas fa-user" style="color:var(--accent3);margin-right:8px"></i>Who I Am</h4>
+          <p style="color:var(--muted);font-size:14px" id="bio-text"></p>
+        </div>
+        <div class="card reveal" style="margin-bottom:18px">
+          <h4 style="margin-bottom:8px"><i class="fas fa-book-open" style="color:var(--accent3);margin-right:8px"></i>Relevant Coursework</h4>
+          <div class="skill-chips" id="coursework"></div>
+        </div>
+        <div class="card reveal">
+          <h4 style="margin-bottom:8px"><i class="fas fa-star" style="color:var(--accent3);margin-right:8px"></i>Strengths</h4>
+          <div class="skill-chips" id="strengths"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Education</h2>
+      <div class="divider"></div>
+    </div>
+    <div id="edu-container"></div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Skills & <span class="gradient-text">Expertise</span></h2>
+      <p class="section-sub">My technical proficiency across various technologies</p>
+      <div class="divider"></div>
+    </div>
+    <div class="grid-2">
+      <div class="card reveal">
+        <h3 style="margin-bottom:14px"><i class="fas fa-code" style="color:var(--accent);margin-right:8px"></i>Programming Languages</h3>
+        <div id="lang-skills"></div>
+      </div>
+      <div class="card reveal">
+        <h3 style="margin-bottom:14px"><i class="fas fa-globe" style="color:var(--accent);margin-right:8px"></i>Web & Databases</h3>
+        <div id="web-skills"></div>
+      </div>
+    </div>
+    <div class="card reveal" style="margin-top:20px">
+      <h3 style="margin-bottom:14px"><i class="fas fa-brain" style="color:var(--accent2);margin-right:8px"></i>AI & ML</h3>
+      <div id="ai-skills"></div>
+    </div>
+    <div class="card reveal" style="margin-top:20px">
+      <h3 style="margin-bottom:12px"><i class="fas fa-tools" style="color:var(--accent3);margin-right:8px"></i>Tools & Technologies</h3>
+      <div class="skill-chips" id="tool-chips"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <p class="section-sub">Building solutions that make a difference</p>
+      <div class="divider"></div>
+    </div>
+    <div class="filter-row">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="ml">AI / ML</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+    </div>
+    <div class="grid-2" id="projects-container"></div>
+  </div>
+</section>
+
+<!-- AI Demo -->
+<section id="demo">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Interactive <span class="gradient-text">AI Demo</span></h2>
+      <p class="section-sub">Try a client-side spam/phishing classifier (Naive-Bayes style keyword scoring)</p>
+      <div class="divider"></div>
+    </div>
+    <div class="grid-2">
+      <div class="demo-box reveal">
+        <h3 style="margin-bottom:10px"><i class="fas fa-envelope" style="color:var(--accent);margin-right:8px"></i>Message Classifier</h3>
+        <textarea id="demo-text" placeholder="Paste an email or SMS message here..."></textarea>
+        <button class="btn btn-primary" id="demo-btn"><i class="fas fa-magic"></i> Analyze</button>
+        <div id="demo-result" style="margin-top:14px"></div>
+      </div>
+      <div class="demo-box reveal">
+        <h3 style="margin-bottom:10px"><i class="fas fa-chart-bar" style="color:var(--accent2);margin-right:8px"></i>How It Works</h3>
+        <p style="color:var(--muted);font-size:14px;margin-bottom:10px">A lightweight Naive-Bayes-inspired scorer running entirely in your browser. It tokenizes the message, matches against spam/phishing keyword lexicons, and produces a risk score plus an explanation.</p>
+        <div class="skill-chips" id="spam-kws"></div>
+        <p style="color:var(--muted);font-size:12px;margin-top:12px">Tip: try "Congratulations! You won a free iPhone. Click here to claim your prize now." or "Hey, are we still meeting for lunch tomorrow?"</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Certifications & <span class="gradient-text">Badges</span></h2>
+      <p class="section-sub">Continuous learning across cloud, AI and development</p>
+      <div class="divider"></div>
+    </div>
+    <div class="timeline" id="certs-container"></div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <p class="section-sub">Let's discuss how we can work together</p>
+      <div class="divider"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="card reveal">
+        <h3 style="margin-bottom:14px">Let's Connect</h3>
+        <div id="contact-methods"></div>
+        <div class="social-row" id="contact-social"></div>
+      </div>
+      <div class="card reveal">
+        <h3 style="margin-bottom:14px">Send a Message</h3>
+        <form class="contact-form" onsubmit="handleForm(event)">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Your Message" required></textarea>
+          <button class="btn btn-primary" type="submit"><i class="fas fa-paper-plane"></i> Send</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 Menuga Sai Venkata Viswanadh. Built with <i class="fas fa-heart" style="color:#ef4444"></i> using HTML, CSS & JavaScript.</p>
+  <p style="font-size:12px;margin-top:6px;color:var(--muted)">Interactive AI Portfolio · ML & Generative AI</p>
+</footer>
+
+<!-- Chatbot -->
+<button class="chat-fab" id="chat-fab" aria-label="Open chat"><i class="fas fa-robot"></i></button>
+<div class="chat-window" id="chat-window">
+  <div class="chat-header">
+    <div class="title"><i class="fas fa-robot"></i> Viswanadh AI Assistant</div>
+    <button style="background:none;border:0;color:#fff;font-size:18px;cursor:pointer" id="chat-close">&times;</button>
+  </div>
+  <div class="chat-body" id="chat-body"></div>
+  <div class="quick-replies" id="quick-replies"></div>
+  <div class="chat-input">
+    <input type="text" id="chat-input" placeholder="Ask about skills, projects...">
+    <button id="chat-send">Send</button>
+  </div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/chatbot.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>
